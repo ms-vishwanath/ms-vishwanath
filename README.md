@@ -28,18 +28,18 @@ Coimbatore, India · Open for freelance · **[www.vishwanath.space](https://www.
 
 ## In numbers
 
-- 58 web apps and sites online, [all linked on my portfolio](https://www.vishwanath.space/#work)
+- 57 web apps and sites online, [all linked on my portfolio](https://www.vishwanath.space/#work)
 - 404,190 lines of source code across 61 public repositories (counted on 17 Dec 2026)
 - 111 open-source React components in Fruit Design
 - 40+ microservices in one super-app architecture I designed
 
 ## Where I work
 
-- **Full Stack AI Engineer** at a product company in Chennai, Sep 2025 to present
+- **Full Stack AI Engineer** at Intecai Digital Limited, Chennai, Sep 2025 to present
 - **[Fruit Labs](https://fruitlabs.online)**: founder of the open source lab behind Fruit Design and Fruit Draw
 - **[GiraffAI](https://www.giraffai.in)**: my own venture for web development, AI solutions and automation
 - **[Render Room](https://www.renderroom.in)**: the technology and AI automation side of a video editing studio
-- **[CodeZCorp](https://www.codezcorp.com)**: full stack mentor
+- **[CodeZCorp](https://www.codezcorp.com)**: director and full stack mentor, Nov 2024 to present
 
 ## Stack
 
